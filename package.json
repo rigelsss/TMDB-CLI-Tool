@@ -1,0 +1,9 @@
+{
+  "name": "tmdb-cli",
+  "version": "1.0.0",
+  "description": "Mostra listas de filmes do TMDB no terminal",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
